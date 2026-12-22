@@ -21,7 +21,7 @@
 		"typescript": "^5.9.3"
 	},
 	"dependencies": {
-		"@microservice-cinema/contracts": "^1.2.9",
+		"@microservice-cinema/contracts": "^1.2.10",
 		"@nestjs/common": "^11.1.23",
 		"@nestjs/config": "^4.0.4",
 		"@nestjs/microservices": "^11.1.23"
